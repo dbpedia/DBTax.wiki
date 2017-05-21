@@ -13,6 +13,8 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://storage.googleapis.
 
 ### Warmup period
 * Reading DBTax Paper [DBTax Paper](http://jens-lehmann.org/files/2015/semantics_dbtax.pdf) 
+* Downloading latest Wikipedia Dumps and loading them to MySQL
+
 
 
 
