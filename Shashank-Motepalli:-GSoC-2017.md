@@ -19,6 +19,8 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 
 ### Week 1 
 * Scripts to download latest WikiDumps [Pull Request](https://github.com/dbpedia/DBTax/pull/1)
+* Set up MySQL config file and jdbc connection
+* Worked on Stage 1 basic version. [Pull Request](https://github.com/dbpedia/DBTax/pull/3)
 
 
 
