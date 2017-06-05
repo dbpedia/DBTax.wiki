@@ -23,4 +23,8 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 * Worked on Stage 1 basic version. [Pull Request](https://github.com/dbpedia/DBTax/pull/3)
 
 
+### Week 2
+* Integrated Codacy into the project for automated code reviews.
+* Fixed few issues in Phase 1 as per suggestions. 
+* Worked on the basic version of Stage 2 A: Prominent Node Discovery Algorithm. [Pull Request](https://github.com/dbpedia/DBTax/pull/5)
 
