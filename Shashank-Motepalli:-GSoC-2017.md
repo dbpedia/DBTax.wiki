@@ -26,5 +26,7 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 ### Week 2
 * Integrated Codacy into the project for automated code reviews.
 * Fixed few issues in Stage 1 code as per suggestions. 
-* Worked on the basic version of Stage 2 A: Prominent Node Discovery Algorithm. [Pull Request](https://github.com/dbpedia/DBTax/pull/5)
-
+* Worked on the basic version of Stage 2 A: Prominent Node Discovery Algorithm. 
+* Refactor the code for Stage 2 B: NLP is-a Relationship
+* Coded the Stage 2 C: score for interlanguage links
+Work: [Pull Request](https://github.com/dbpedia/DBTax/pull/5) Work is separated by different commits.
