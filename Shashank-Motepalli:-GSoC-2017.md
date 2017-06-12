@@ -17,17 +17,20 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 * Downloading latest Wikipedia Dumps and loading them to MySQL.
 
 
-### Week 1 
-* Scripts to download latest WikiDumps [Pull Request](https://github.com/dbpedia/DBTax/pull/1)
-* Set up MySQL config file and jdbc connection
-* Worked on Stage 1 basic version. [Pull Request](https://github.com/dbpedia/DBTax/pull/3)
-
-
-### Week 2
-* Integrated Codacy into the project for automated code reviews.
-* Fixed few issues in Stage 1 code as per suggestions. 
-* Worked on the basic version of Stage 2 A: Prominent Node Discovery Algorithm. 
-* Refactor the code for Stage 2 B: NLP is-a Relationship
-* Coded the Stage 2 C: score for interlanguage links
-
-Work: [Pull Request](https://github.com/dbpedia/DBTax/pull/5) tasks are separated by different commits.
+### Daily Progress 
+| Date  | Day | Tasks done|
+| ------------- | ------------- |----------------------------------------------------|
+| 30 May| Tuesday | • I tried to extend the Python scripts to download Wikipedia dumps (Developed during community bonding period) to download all required dumps.<br>• But importing dumps into the MySQL database causes the timeout for dumps of the page table (1.3GB .sql file)<br>• I tried changing the configurations in Python MySQL connectors but wasn’t successful in importing huge dumps.|
+| 31 May| Wednesday |• Set up MySQL JDBC Connection in maven dependency and tried to import.<br> • Played with configurations of MySQL JDBC driver but ended with no luck.<br>• Found that MySQL in the command line is the only simple way to import huge dumps. |
+|1 June| Thursday |• Started learning Shell Scripts.<br>• I found out that Windows is causing a lot of permission issues. Anyways mostly as the final server would be an Ubuntu machine, I Dual booted to have Ubuntu on my machine and tested on it|
+|2 June|Friday|• Wrote a shell script to download Wikipedia dumps [Pull Request]( https://github.com/dbpedia/DBTax/pull/1). <br>• Testing the code took quite a lot of time due to huge size.<br>• Created a readme for scripts folder. [readme](https://github.com/dbpedia/DBTax/blob/master/DownloadWikiDumps/readme.md) |
+|3 June| Saturday|• Read Stage 1 in the paper once again.<br>• Set up MySQL config file to ease the use. <br>• Started to code the extraction of leaves.|
+|4 June| Sunday| • Most of the time was struck due to limit on MySQL JDBC connections. I tried to mix and match of continuing the same connection and closing. I don’t know how it finally worked.<br>• Completed complete Stage 1 code, till adding edge and node tables and pushed it. [Pull Request](https://github.com/dbpedia/DBTax/pull/3)|
+|5 June| Monday|• Integrated Codacy into project repository for automated code reviews.<br>• Fixed the issues raised by Codacy in previous|
+|6 June| Tuesday|• Read and noted down all steps of Stage 2 again. <br>•Refactored code for Algorithm in Stage 2(Part A).[Pull Request](https://github.com/dbpedia/DBTax/pull/5) |
+|7 June|Wednesday|• Copied the code from Yago tools to our repository. <br>•Fixed 37 issues out of 52 issues raised by Codacy while pushing the copied code. [Commit](https://github.com/dbpedia/DBTax/pull/5/commits/2f5ed780dc882db56483742306e9e39a9be9346c)|
+|8 June|Thursday|• Birthday fun and didn't code|
+|9 June|Friday| • Implemented ClassesIdentification.java which corresponds to Stage 2 B: NLP is-a relationships which loop over all prominent nodes and marks is_plural field. [Commit](https://github.com/dbpedia/DBTax/pull/5/commits/e078e4866fb3101b27ccda6981c1278cb155380c) |
+|10 June|Saturday|• Got the corresponding code for interlang_score calculation and integrated it. <br>• Later I created InterLanguageScores class which looped through all classes to calculate and update scores in Node table.<br>• Test running the complete lifecycle till date.|
+|11 June|Sunday|• Running is taking a lot of time. But Stage 2(prominent node discovery) is taking a lot of time. So, I made few changes to code which made a huge difference in running time. But caused MySQL JDBC connection error, so I randomly initialized some Thread.sleep(2000) to complete all pending MySQL processes. A better solution is needed to worked upon later. <br>• Re-read the Stage 3 and 4 in paper tried to figure out the corresponding codes present in original repository.|
+|12 June|Monday| • Tried to understand the codes in original repository, related to Stage 3 and 4.<br>•Contacted mentors regarding queries in Stage 3 and 4, I was struck in understanding the input types in both these stages. <br>• Updated the wiki pages.|
