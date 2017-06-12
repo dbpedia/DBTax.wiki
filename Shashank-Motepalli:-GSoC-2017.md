@@ -11,12 +11,6 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 
 
 
-### Warmup period
-* Reading DBTax Paper [DBTax Paper](http://jens-lehmann.org/files/2015/semantics_dbtax.pdf)
-* Created a progress page. 
-* Downloading latest Wikipedia Dumps and loading them to MySQL.
-
-
 ### Daily Progress 
 | Date  | Day | Tasks done|
 | ------------- | ------------- |----------------------------------------------------|
@@ -29,7 +23,7 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |5 June| Monday|• Integrated Codacy into project repository for automated code reviews.<br>• Fixed the issues raised by Codacy in previous|
 |6 June| Tuesday|• Read and noted down all steps of Stage 2 again. <br>•Refactored code for Algorithm in Stage 2(Part A).[Pull Request](https://github.com/dbpedia/DBTax/pull/5) |
 |7 June|Wednesday|• Copied the code from Yago tools to our repository. <br>•Fixed 37 issues out of 52 issues raised by Codacy while pushing the copied code. [Commit](https://github.com/dbpedia/DBTax/pull/5/commits/2f5ed780dc882db56483742306e9e39a9be9346c)|
-|8 June|Thursday|• Birthday fun and didn't code|
+|8 June|Thursday|• Birthday fun |
 |9 June|Friday| • Implemented ClassesIdentification.java which corresponds to Stage 2 B: NLP is-a relationships which loop over all prominent nodes and marks is_plural field. [Commit](https://github.com/dbpedia/DBTax/pull/5/commits/e078e4866fb3101b27ccda6981c1278cb155380c) |
 |10 June|Saturday|• Got the corresponding code for interlang_score calculation and integrated it. <br>• Later I created InterLanguageScores class which looped through all classes to calculate and update scores in Node table.<br>• Test running the complete lifecycle till date.|
 |11 June|Sunday|• Running is taking a lot of time. But Stage 2(prominent node discovery) is taking a lot of time. So, I made few changes to code which made a huge difference in running time. But caused MySQL JDBC connection error, so I randomly initialized some Thread.sleep(2000) to complete all pending MySQL processes. A better solution is needed to worked upon later. <br>• Re-read the Stage 3 and 4 in paper tried to figure out the corresponding codes present in original repository.|
