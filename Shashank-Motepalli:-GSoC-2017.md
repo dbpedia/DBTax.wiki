@@ -34,3 +34,6 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |16 June|Friday|• Refactored and ran Cycle removal and T-Box Generation Code. <br> • Faced a few issues as multiple languages seem to appear in the output. |
 |17 June|Saturday| |
 |18 June|Sunday|• Wrote code for A-Box generation.<br> • Submitted Mentors output dataset for review|
+|19 June|Monday|• Got valuable inputs from Marco. • Understood that I was dealing with wrong dataset and tried downloading dataset but space issues in machine.|
+|20 June|Tuesday|• Reinstalled Ubuntu with increased the partition size and did basic setup. • Started download of Wikipedia Dumps.|
+ 
