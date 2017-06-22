@@ -34,9 +34,10 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |16 June|Friday|• Re factored and ran Cycle removal and T-Box Generation Code. <br> • Faced a few issues as multiple languages seem to appear in the output. |
 |17 June|Saturday| |
 |18 June|Sunday|• Wrote code for A-Box generation.<br> • Submitted Mentors output dataset for review|
-|19 June|Monday|• Got valuable inputs from Marco.<br> • Understood that I was dealing with wrong dataset and tried downloading dataset but space issues in machine.|
+|19 June|Monday|• Got valuable inputs from Marco.<br> • Understood that I was dealing with wrong dataset and tried downloading data set but space issues in machine.|
 |20 June|Tuesday|• Reinstalled Ubuntu with increased the partition size and did basic setup. <br>• Setup MySQL and Java on machine.<br>• Started download of En-Wikipedia latest Dumps.|
-|21 June|Wednesday|• Installed IntelliJ IDEA IDE and configured the project.<br>• Corrections in the A-Box generation steps.<br>• Learned basics of H2 Database.<br>• Learned about Log4j.<br>• Setup Log4j in the project.|
+|21 June|Wednesday|• Installed IntelliJ IDEA IDE and configured the project.<br>• Corrections in the A-Box generation steps as per inputs of Mentors.<br>• Learned basics of H2 Database.<br>• Learned about Log4j.<br>• Setup Log4j in the project.|
+|22 June|Thursday|• Download of Dumps still in progress.<br>• Tried changing MySQL configurations to dump data faster.|
 
 
  
