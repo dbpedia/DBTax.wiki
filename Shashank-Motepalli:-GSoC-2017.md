@@ -38,7 +38,7 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |20 June|Tuesday|• Reinstalled Ubuntu with increased the partition size and did basic setup. <br>• Setup MySQL and Java on machine.<br>• Started download of En-Wikipedia latest Dumps.|
 |21 June|Wednesday|• Installed IntelliJ IDEA IDE and configured the project.<br>• Corrections in the A-Box generation steps as per inputs of Mentors.<br>• Learned basics of H2 Database.<br>• Learned about Log4j.<br>• Setup Log4j in the project.|
 |22 June|Thursday|• Download of Dumps still in progress.<br>• Tried changing MySQL configurations to dump data faster.|
-|23 June|Friday|• Tried to understand what steps would affect internationalization(Multi-lingual). <br>• Read about various stemming and lemmization techniques.<br>• Proposed use of Stanford NLP in place of yago-aida tools to support faster development in 6 languages with minimal changes. <br>• Downloaded and started importing Wiki dumps onto DBpedia server.|
+|23 June|Friday|• Tried to understand what steps would affect internationalization(Multi-lingual). <br>• Read about various stemming and lemmization techniques.<br>• Proposed use of Stanford NLP in place of yago-aida tools to support faster development in 6 languages with minimal changes. <br>• Downloaded and started importing Wiki dumps on DBpedia Italian server.|
 
 
  
