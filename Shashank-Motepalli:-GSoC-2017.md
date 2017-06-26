@@ -39,6 +39,10 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |21 June|Wednesday|• Installed IntelliJ IDEA IDE and configured the project.<br>• Corrections in the A-Box generation steps as per inputs of Mentors.<br>• Learned basics of H2 Database.<br>• Learned about Log4j.<br>• Setup Log4j in the project.|
 |22 June|Thursday|• Download of Dumps still in progress.<br>• Tried changing MySQL configurations to dump data faster.|
 |23 June|Friday|• Tried to understand what steps would affect internationalization(Multi-lingual). <br>• Read about various stemming and lemmization techniques.<br>• Proposed use of Stanford NLP in place of yago-aida tools to support faster development in 6 languages with minimal changes. <br>• Downloaded and started importing Wiki dumps on DBpedia Italian server.|
+|24 June|Saturday|• Integrated Standford NLP Lemmatizer.<br>• Started to read about available Lemmatizers and Stemmers for Indian languages.|
+|25 June|Sunday||
+|26 June|Monday|• Read about Wordnet and tested it for Hindi.<br>• Looked at lemmatizers and stemmers for Italian language.<br>• Documented possible approaches for multi-lingual conversion. [notes link](https://docs.google.com/document/d/1b9sjb8-_wQPgq7pZbzOyJ_4_cyVrVkjVLv-qL1KeFbc/edit?usp=sharing)|
+   
 
 
  
