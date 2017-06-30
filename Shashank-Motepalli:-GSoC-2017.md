@@ -42,6 +42,10 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |24 June|Saturday|• Integrated Standford NLP Lemmatizer.<br>• Started to read about available Lemmatizers and Stemmers for Indian languages.|
 |25 June|Sunday||
 |26 June|Monday|• Read about Wordnet and tested it for Hindi.<br>• Looked at lemmatizers and stemmers for Italian language.<br>• Documented possible approaches for multi-lingual conversion. [notes link](https://docs.google.com/document/d/1b9sjb8-_wQPgq7pZbzOyJ_4_cyVrVkjVLv-qL1KeFbc/edit?usp=sharing)|
+|27 June|Tuesday|• Had understood mistakes on my approach of Interlanguage links.<br>• Tried to refactor my approach specified. |
+|28 June|Wednesday|• Faced memory full, while dumping categorylinks, killed the process of uploading.|
+|29 June|Thursday|• Had bi-weekly review meeting.<br>• Cleared doubts and read about pruning instances step.<br>• Read about various tech to deal with huge files like bzless, zcat and others. |
+|30 June|Friday|• Started download of Dataset on Italian DBpedia server, this time with extra space and nohup.|
    
 
 
