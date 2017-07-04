@@ -46,6 +46,10 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |28 June|Wednesday|• Faced memory full, while dumping categorylinks, killed the process of uploading.|
 |29 June|Thursday|• Had bi-weekly review meeting.<br>• Cleared doubts and read about pruning instances step.<br>• Read about various tech to deal with huge files like bzless, zcat and others. |
 |30 June|Friday|• Started download of Dataset on Italian DBpedia server, this time with extra space and nohup.|
+|31 June|Saturday|• Ran sample codes about how to read and process .ttl files.<br>• Issues with compiling of Apache Log4j<br>• Download of dataset is happening still.|
+|1 July|Sunday||
+|2 July|Monday|• Download of datasets is completed.<br> • Connected to remote MySQL server through port forwarding, after initial trails with JSCH.|
+|3 July|Tuesday|• Replaced Apache Log4j with slf4j as the earlier is not able to recognize its config file. <br> • Found that threshold calculation code is going to infinite loop as I choose only 600 and it is not converging. |
    
 
 
