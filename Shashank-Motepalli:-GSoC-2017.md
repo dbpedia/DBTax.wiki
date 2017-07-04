@@ -49,7 +49,7 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |31 June|Saturday|• Ran sample codes about how to read and process .ttl files.<br>• Issues with compiling of Apache Log4j<br>• Download of dataset is happening still.|
 |1 July|Sunday||
 |2 July|Monday|• Download of datasets is completed.<br> • Connected to remote MySQL server through port forwarding, after initial trails with JSCH.|
-|3 July|Tuesday|• Replaced Apache Log4j with slf4j as the earlier is not able to recognize its config file. <br> • Found that threshold calculation code is going to infinite loop as I choose only 600 and it is not converging. |
+|3 July|Tuesday|• Replaced Apache Log4j with slf4j as the earlier is not able to recognize its config file. <br> • Started to run Stage 1 on new dataset, understood that we need to port some changes to handle excess connections.<br>• Started to set up H2 Database in the project.<br>• Generated a sample database for the project. |
    
 
 
