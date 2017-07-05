@@ -49,8 +49,8 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |31 June|Saturday|• Ran sample codes about how to read and process .ttl files.<br>• Issues with compiling of Apache Log4j<br>• Download of dataset is happening still.|
 |1 July|Sunday||
 |2 July|Monday|• Download of datasets is completed.<br> • Connected to remote MySQL server through port forwarding, after initial trails with JSCH.|
-|3 July|Tuesday|• Replaced Apache Log4j with slf4j as the earlier is not able to recognize its config file. <br> • Started to run Stage 1 on new dataset, understood that we need to port some changes to handle excess connections.<br>• Started to set up H2 Database in the project.<br>• Generated a sample database for the project. |
-   
+|3 July|Tuesday|• Started running the application on entire dataset.<br> •  Replaced Apache Log4j with slf4j as the earlier is not able to recognize its config file. <br> • Started to run Stage 1 on new dataset, understood that we need to port some changes to handle excess connections.<br>• Started to set up H2 Database in the project.<br>• Generated a sample database for the project. |
+|4 July|Wednesday|• Designed an approach for sampling the database to enable faster development. [Document](https://docs.google.com/document/d/1Cgmm9X0qC8pb-gKGqsW4bEsCi70ehq199Cr1PSO9s8Q/edit?usp=sharing) <br> • Removed all the yago libraries from the project.<br>• Investigated issues on automated threshold calculations and also MySQL query queue.<br>• Pruning instances based on DBpedia en instances file is coded.| 
 
 
  
