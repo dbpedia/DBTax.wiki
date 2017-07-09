@@ -54,3 +54,4 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |6 July|Thursday|• Pruning Instances based on redirects, labels file. <br> • Output of A-Box Page type assignment generated.<br>• Started working on sampling database on musicians.|
 |7 July|Friday|• Sampled the database, created a dump of the sample database SQL script.<br> • Started looking at ways to use MySQL scripts into H2 database.|
 |8 July|• Read about ways to improve the performance of the queries, handling higher traffic of queries. <br>• Integrated batch processing into code, started testing its performance.|
+|9 July|• Stage 1 still running.(Hopefully the changes previously done yesterday have helped the code.) <br> • I have learnt about JSP and run a started app.|
