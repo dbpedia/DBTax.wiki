@@ -53,5 +53,6 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |5 July|Wednesday|• Designed an approach for sampling the database to enable faster development. [Document](https://docs.google.com/document/d/1Cgmm9X0qC8pb-gKGqsW4bEsCi70ehq199Cr1PSO9s8Q/edit?usp=sharing) <br> • Removed all the yago libraries from the project.<br>• Investigated issues on automated threshold calculations and also MySQL query queue. Issue #9 and #10 <br>• Pruning instances based on DBpedia en instances file is coded.| 
 |6 July|Thursday|• Pruning Instances based on redirects, labels file. <br> • Output of A-Box Page type assignment generated.<br>• Started working on sampling database on musicians.|
 |7 July|Friday|• Sampled the database, created a dump of the sample database SQL script.<br> • Started looking at ways to use MySQL scripts into H2 database.|
-|8 July|• Read about ways to improve the performance of the queries, handling higher traffic of queries. <br>• Integrated batch processing into code, started testing its performance.|
-|9 July|• Stage 1 still running.(Hopefully the changes previously done yesterday have helped the code.) <br> • I have learnt about JSP and run a started app.|
+|8 July|Saturday|• Read about ways to improve the performance of the queries, handling higher traffic of queries. <br>• Integrated batch processing into code, started testing its performance.|
+|9 July|Sunday|• Stage 1 still running.(Hopefully the changes previously done yesterday have helped the code.) <br> • I have learnt about JSP and run a started app.|
+|10 July|Monday|• Stage 1 is running on. <br> • Adjusted Sample database to query entire musicians instead of limiting to 1 in the scripts. But results didnt look impressive. Need to work on a new strategy.|
