@@ -58,4 +58,7 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |10 July|Monday|• Stage 1 is running on. <br> • Adjusted Sample database to query entire musicians instead of limiting to 1 in the scripts. But results didnt look impressive. Need to work on a new strategy.|
 |11 July|Tuesday| • Read the paper again and investigated code of Stage 1, 2 and 4. In this process, I have found many potential issues and bugs. I have fixed a few in plural identifications and many refactoring of codes.<br> • Learned how to write a RDF Jena Model using Java APIs and have changed PageTypeAssignment code accordingly.<br> • Tried to improve PageTypeAssigment coverage by recursion but faced Stack Overflow issues, limited to 1 level now.|
 |12 July|Wednesday|• Gone through the 3rd stage paper and code. The pruning instances code is implemented twice, few bugs were fixed ie, Instead of leaves all nodes were sent to cycle removal code. Many issues which were never realized were noted down.|
-|13 July|Thursday|• Noted down all the issues for the bi-weekly call|
+|13 July|Thursday|• Noted down all the issues for the bi-weekly call.<br> •  Worked on few changes in code.|
+|14 July|Friday|• Worked on the Stage 3 code.<br> •  Had a call with Dimitris on discussing my doubts|
+|15 July|Saturday||
+|16 July| Sunday|• Re factored code, solved Codacy various issues [Pull Request](https://github.com/dbpedia/DBTax/pull/11)|
