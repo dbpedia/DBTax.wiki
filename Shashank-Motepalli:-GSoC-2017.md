@@ -62,3 +62,4 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |14 July|Friday|• Worked on the Stage 3 code.<br> •  Had a call with Dimitris on discussing my doubts|
 |15 July|Saturday||
 |16 July| Sunday|• Re factored code, solved Codacy various issues [Pull Request](https://github.com/dbpedia/DBTax/pull/11)|
+|17 July} Monday|• Tried to establish H2 database into our project. Faced few issues with hexadecimal conversions.|
