@@ -64,3 +64,4 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |16 July| Sunday|• Re factored code, solved Codacy various issues [Pull Request](https://github.com/dbpedia/DBTax/pull/11)|
 |17 July| Monday|• Tried to establish H2 database into our project. Faced few issues with hexadecimal conversions.|
 |18 July|Tuesday|• Worked on cycle removal code in Page Type Assignment. Running took very long time, but was succesful [PR](https://github.com/dbpedia/DBTax/pull/12)|
+|19 July| Wednesday|• Fixed codacy issues in all files of root folder. <br> • Refactored code in instances file.| 
