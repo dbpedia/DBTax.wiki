@@ -65,3 +65,8 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |17 July| Monday|• Tried to establish H2 database into our project. Faced few issues with hexadecimal conversions.|
 |18 July|Tuesday|• Worked on cycle removal code in Page Type Assignment. Running took very long time, but was succesful [PR](https://github.com/dbpedia/DBTax/pull/12)|
 |19 July| Wednesday|• Fixed codacy issues in all files of root folder. <br> • Refactored code in instances file.| 
+|19 July|Thursday|• Video call to discuss progress with mentors.<br>• Got quite a few suggestions on the output.|
+|20 July|Friday|• Compared the dataset output of A-Box with expected outputs.<br>• I tried to investigate the chances of the error|
+|21 July|Saturday|• Reading instances from DBpedia datasets caused few errors due to encoding issues.<br> • Created a jar file to run stage 1 on the server.|
+|22 July|Sunday||
+|23 July|Monday||
