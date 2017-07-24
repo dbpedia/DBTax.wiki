@@ -67,7 +67,7 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |19 July| Wednesday|• Fixed codacy issues in all files of root folder. <br> • Refactored code in instances file.| 
 |19 July|Thursday|• Video call to discuss progress with mentors.<br>• Got quite a few suggestions on the output.|
 |20 July|Friday|• Compared the dataset output of A-Box with expected outputs.<br>• I tried to investigate the chances of the error|
-|21 July|Saturday|• Reading instances from DBpedia datasets caused few errors due to encoding issues.<br> • Created a jar file to run stage 1 on the server.|
-|22 July|Sunday|• Communication links failure error in Stage 1 has been fixed.
- [Sol](https://stackoverflow.com/a/10772407/5405907)|
+|21 July|Saturday|• Reading instances from DBpedia datasets caused few errors due to encoding issues.<br> • Created a jar file to run stage 1 on the server. The jar file on server had made performance better.|
+|22 July|Sunday|• Communication links failure error in Stage 1 has been fixed. 
+ [Sol](https://stackoverflow.com/a/10772407/5405907) Now stage 1 on entire dataset is running.|
 |23 July|Monday||
