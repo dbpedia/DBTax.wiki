@@ -68,8 +68,7 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |20 July|Thursday|• Video call to discuss progress with mentors.<br>• Got quite a few suggestions on the output.|
 |21 July|Friday|• Compared the dataset output of A-Box with expected outputs.<br>• I tried to investigate the chances of the error|
 |22 July|Saturday|• Reading instances from DBpedia datasets caused few errors due to encoding issues.<br> • Created a jar file to run stage 1 on the server. The jar file on server had made performance better.|
-|23 July|Sunday|• Communication links failure error in Stage 1 has been fixed. 
- [Sol](https://stackoverflow.com/a/10772407/5405907) Now stage 1 on entire dataset is running.|
+|23 July|Sunday|• Communication links failure error in Stage 1 has been fixed. [Sol](https://stackoverflow.com/a/10772407/5405907) Now stage 1 on entire dataset is running.|
 |24 July|Monday|• Refactored codes in all files to non-static and have connection as parameter to constructor.<br> • Started running DBTax pipeline till end of stage 2 in server.|
 |25 July|Tuesday||
 |26 July|Wednesday||
