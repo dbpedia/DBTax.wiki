@@ -70,9 +70,9 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |22 July|Saturday|• Reading instances from DBpedia datasets caused few errors due to encoding issues.<br> • Created a jar file to run stage 1 on the server. The jar file on server had made performance better.|
 |23 July|Sunday|• Communication links failure error in Stage 1 has been fixed. [Sol](https://stackoverflow.com/a/10772407/5405907) Now stage 1 on entire dataset is running.|
 |24 July|Monday|• Refactored codes in all files to non-static and have connection as parameter to constructor.<br> • Started running DBTax pipeline till end of stage 2 in server.|
-|25 July|Tuesday||
-|26 July|Wednesday||
-|27 July|Thursday||
+|25 July|Tuesday|• I have use a dummy set for pruning instances. When I tried to work with the DBpedia instances file, caused stackoverflow error. Decided to store in file.<br> • Found that loading the Redirects model is causing memory full on Java, need to come up with a new approach.|
+|26 July|Wednesday|• Learnt RDF4j and integrated the step in PageTypeAssignment.|
+|27 July|Thursday|• Investigated the errors in Stage 3. Found that I am replacing "_" while finding the heads. Compared the new results.|
 |28 July|Friday||
 |29 July|Saturday||
 |30 July|Sunday||
