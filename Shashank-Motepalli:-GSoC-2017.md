@@ -81,6 +81,6 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |2 Aug|Wednesday| |
 |3 Aug|Thursday|• Compared the output of A-Box with ideal(previous) output, found few anomalies. These generated outputs have used Yago NLP tools.<br> • Setting up Java-8 on Server|
 |4 Aug|Friday|• Fixed the setup of Java-8. The problem being the 64bit architecture not supporting 32bit JVM.<br>• Started running using Stanford NLP on server.|
-|5 Aug|Saturday||
-|6 Aug|Sunday||
+|5 Aug|Saturday|• |
+|6 Aug|Sunday|• Compared results of T-Box. Tried tweaking a few parameters in isPlural identification. <br>• Started running A-Box generation after making changes. |
 |7 Aug|Monday||
