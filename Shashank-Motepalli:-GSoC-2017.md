@@ -83,4 +83,5 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |4 Aug|Friday|• Fixed the setup of Java-8. The problem being the 64bit architecture not supporting 32bit JVM.<br>• Started running using Stanford NLP on server.|
 |5 Aug|Saturday|• |
 |6 Aug|Sunday|• Compared results of T-Box. Tried tweaking a few parameters in isPlural identification. <br>• Started running A-Box generation after making changes. |
-|7 Aug|Monday||
+|7 Aug|Monday|• Tried to fix MySQL to H2 conversion. Tried different tools like SquirrelSQL, openDBCopy and others. Fixed upon SquirrelSQL to copy data from MySQL tables to H2 embedded.|
+|8 Aug|Tuesday||
