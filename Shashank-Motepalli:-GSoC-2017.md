@@ -84,4 +84,11 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |5 Aug|Saturday|• |
 |6 Aug|Sunday|• Compared results of T-Box. Tried tweaking a few parameters in isPlural identification. <br>• Started running A-Box generation after making changes. |
 |7 Aug|Monday|• Tried to fix MySQL to H2 conversion. Tried different tools like SquirrelSQL, openDBCopy and others. Fixed upon SquirrelSQL to copy data from MySQL tables to H2 embedded.|
-|8 Aug|Tuesday||
+|8 Aug|Tuesday|• A-Box model writing caused few Jar issues, so I ported to Apache Jena and started running.|
+|9 Aug|Wednesday|• Data was not found when accessing through H2 database, so tried to generated scripts and use those for initialising the database, instead of trying to store a DB file.|
+|10 Aug|Thursday|• |
+|11 Aug|Friday||
+|12 Aug|Saturday|• Started running A-Box on entire dataset considering heads of only prominent nodes. Expecting good results, but running might be longer because I kept multi level.|
+|13 Aug|Sunday||
+|14 Aug|Monday||
+|15 Aug|Tuesday||
