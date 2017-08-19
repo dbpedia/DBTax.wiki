@@ -90,7 +90,7 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |11 Aug|Friday|• Integrated H2 into application, faced few issues like "Merge" instead of "Insert Ignore" in H2 database.|
 |12 Aug|Saturday|• Started running A-Box on entire dataset considering heads of only prominent nodes. Expecting good results, but running might be longer because I kept multi level.|
 |13 Aug|Sunday|• |
-|14 Aug|Monday|• |
+|14 Aug|Monday|• Re factored code on instances generation in file input format.<br> • Refactoring T-Box code to generate expected outputs.|
 |15 Aug|Tuesday|• Compared the latest output of A-Box evaluation. <br> •  Generated instances file with one dataset, but found that other two datasets(redirects and labels) cant be accessed in same method.|
 |16 Aug|Wednesday|• I have investigated the output data of expected and generated A-Box files. Experimented possible reasons.|
 |17 Aug|Thursday|• Finally an experiment worked on A-Box evaluation. The problem is resolved by the way the heads were chosen. I have passed the categories from expected T-Box as heads and it worked.|
