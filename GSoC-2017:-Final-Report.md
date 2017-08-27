@@ -11,9 +11,9 @@ The main classification system of DBpedia depends on human curation, which cause
 The approach to unsupervised learning of taxonomy was presented in [DBTax paper](http://jens-lehmann.org/files/2015/semantics_dbtax.pdf). Streamline & improve the approach that is described in the paper and make it easy to run on a new DBpedia release.
 
 ## Pull Requests
-* Worked on fixing inconsistencies with expected output, improvements in Stage 3 and 4. The entire pipeline working version.[PR7](https://github.com/dbpedia/DBTax/pull/13)
-* Cycle removal code in Page type assignment [PR6] (https://github.com/dbpedia/DBTax/pull/12)
-* Remaining steps in Stage 3: T-Box generation and Stage 4: Page type assignment steps [PR5](https://github.com/dbpedia/DBTax/pull/7) 
+* Worked on fixing inconsistencies with expected output, improvements in Stage 3 and 4. The entire pipeline working version.[PR7](https://github.com/dbpedia/DBTax/pull/13) (in review)
+* Cycle removal code in Page type assignment [PR6] (https://github.com/dbpedia/DBTax/pull/12) (merged)
+* Remaining steps in Stage 3: T-Box generation and Stage 4: Page type assignment steps [PR5] (https://github.com/dbpedia/DBTax/pull/7) (closed)
 * Hierarchy Generation Attempt, integrated Logger, ported to Stanford NLP [PR4](https://github.com/dbpedia/DBTax/pull/7)(closed)
 * Stage 2: Prominent node discovery step, Automated Threshold calculation approach [PR3] (merged)
 * Stage 1: Leaf Extraction Step. [PR 2](https://github.com/dbpedia/DBTax/pull/3) (closed)
