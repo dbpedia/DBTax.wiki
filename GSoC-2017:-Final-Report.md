@@ -10,7 +10,10 @@ The main classification system of DBpedia depends on human curation, which cause
 ## Goals
 The approach to unsupervised learning of taxonomy was presented in [DBTax paper](http://jens-lehmann.org/files/2015/semantics_dbtax.pdf). Streamline & improve the approach that is described in the paper and make it easy to run on a new DBpedia release.
 
-## Pull Requests
+## My Work
+Repository I contributed: [DBTax](https://github.com/dbpedia/DBTax)<br>
+Link to my [Daily Progress page](https://github.com/dbpedia/DBTax/wiki/GSoC-2017:-Daily-Progress)
+### Pull Requests
 * Worked on fixing inconsistencies with expected output, improvements in Stage 3 and 4. The entire pipeline working version.[PR7](https://github.com/dbpedia/DBTax/pull/13) (in review)
 * Cycle removal code in Page type assignment [PR6](https://github.com/dbpedia/DBTax/pull/12) (merged)
 * Remaining steps in Stage 3: T-Box generation and Stage 4: Page type assignment steps [PR5](https://github.com/dbpedia/DBTax/pull/7) (closed)
@@ -23,3 +26,6 @@ The approach to unsupervised learning of taxonomy was presented in [DBTax paper]
 The entire pipeline works well for English. 
 * To enable faster testing, we planned to integrate automated testing and CI. This will be done in next few weeks.
 * There are a few open challenges which are encountered and may be worked upon from a research perceptive [Open Challenges](https://github.com/dbpedia/DBTax/wiki/Open-Challenges)
+
+## Acknowledgement
+I would like to thank every member of DBpedia community, especially my mentors, Marco Fossati and Dimitris Kontokostas, for being so nice and helpful. I have learnt a lot in the past 3 months and it has been a great experience to be a part of this wonderful community. I also like to thank DBpedia and Google for giving me this opportunity.
