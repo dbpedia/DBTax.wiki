@@ -4,7 +4,7 @@ Welcome to the DBTax wiki!
 [ReadMe](https://github.com/dbpedia/DBTax/blob/master/README.md)
 
 ## Future work
-[Issues](https://github.com/dbpedia/DBTax/issues)
+[Issues](https://github.com/dbpedia/DBTax/issues)<br>
 [Challenges](https://github.com/dbpedia/DBTax/wiki/Open-Challenges)
 
 ## GSoC 2017 
