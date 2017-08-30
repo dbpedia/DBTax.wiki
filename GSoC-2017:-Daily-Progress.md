@@ -95,5 +95,12 @@ Proposal:[Unsupervised Learning of DBpedia Taxonomy](https://docs.google.com/doc
 |16 Aug|Wednesday|• I have investigated the output data of expected and generated A-Box files. Experimented possible reasons.|
 |17 Aug|Thursday|• Finally an experiment worked on A-Box evaluation. The problem is resolved by the way the heads were chosen. I have passed the categories from expected T-Box as heads and it worked.|
 |18 Aug|Friday|• Since the experiments on A-Box were done and it seems resolved, I have shifted my focus on T-Box generation code. Going trough paper and codes.|
-|19 Aug|Saturday|• |
-|20 Aug|Sunday|• |
+|19 Aug|Saturday|• Investigating Stage 3 in search of potential issues.Going through the paper and codes.|
+|20 Aug|Sunday|• Instances from redirects dataset were loaded using Jena TBD and I stored their heads in Instances MySQL table.<br>• Wrote code required for operations on instances table.|
+|21 Aug|Monday|• Made many modifications on T-Box evaluations and tried running it.|
+|22 Aug|Tuesday|• The outputs were analyzed and made other changes.|
+|23 Aug|Wednesday|• The results of T-Box were analyzed. Investigated reasons of few anomalies, some categories in Node table have issues due to size restrictions varchar(40) and some instances were not pruned. |
+|24 Aug|Thursday|• Had a meeting for analyzing the results. Found that few instances were still present. Discussed about the submission guidelines.|
+|25 Aug|Friday|• Started running from Stage 1 on server.<br>• Cleaning the code.|
+|26 Aug|Saturday|• Cleaning the code. <br> • Documenting instructions to run. |
+|27 Aug|Sunday|• Have pushed the working version of the code.|
